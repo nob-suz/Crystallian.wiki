@@ -16,6 +16,9 @@ Read 1. to 9. for additional information
 
 * channel #crystal-lang at irc.freenode.net
 
+[IRC CHAT #crystal-lang ]
+(http://irclog.crystal-lang.org/crystal-lang)
+
 # Editor support
 
 * Atom: [language-crystal-actual](https://atom.io/packages/language-crystal-actual) and [linter-crystal](https://atom.io/packages/linter-crystal)
