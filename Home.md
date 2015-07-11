@@ -33,6 +33,9 @@ Both in progress:
 
 * [Standard library API](http://crystal-lang.org/api)
 
+# Semi-Official Documentation
+[docrystal.org](http://www.docrystal.org/)
+
 # Try it online
 
 [play.crystal-lang.org]
