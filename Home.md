@@ -33,7 +33,7 @@ Both in progress:
 
 * [Standard library API](http://crystal-lang.org/api)
 
-# Semi-Official Documentation
+# Library Documentation
 [docrystal.org](http://www.docrystal.org/)
 
 # Try it online
