@@ -1,5 +1,10 @@
 Welcome to the crystal wiki!
 
+
+Bountysouece : Crystal Language　Fast as C, slick as Ruby
+https://www.bountysource.com/teams/crystal-lang/fundraiser
+
+
 #This Wiki is collecting additional Information around Crystal Program language 
 
 Read 1. to 9. for additional information
