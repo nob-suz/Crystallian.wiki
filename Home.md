@@ -1,4 +1,4 @@
-Welcome to the crystal wiki!
+#Welcome to the crystal wiki!
 
 
 Bountysouece : Crystal Language　Fast as C, slick as Ruby
