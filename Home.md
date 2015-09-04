@@ -38,6 +38,10 @@ Both in progress:
 
 * [Standard library API](http://crystal-lang.org/api)
 
+# Japanese Official Documentation
+
+http://gh-pages.crystal.pine.moe/docs/
+
 # Library Documentation
 [docrystal.org](http://www.docrystal.org/)
 
