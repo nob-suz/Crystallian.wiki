@@ -38,7 +38,7 @@ Both in progress:
 
 * [Standard library API](http://crystal-lang.org/api)
 
-# Japanese Official Documentation
+# Japanese (Official) Documentation Project
 
 http://gh-pages.crystal.pine.moe/docs/
 
