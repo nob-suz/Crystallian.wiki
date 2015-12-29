@@ -41,7 +41,7 @@ Both in progress:
 
 # Japanese (Official) Documentation Project
 
-http://gh-pages.crystal.pine.moe/docs/
+http://ja.crystal-lang.org/docs/
 
 # Library Documentation
 [docrystal.org](http://www.docrystal.org/)
